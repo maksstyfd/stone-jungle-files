@@ -2,6 +2,82 @@
  "base": "https://raw.githubusercontent.com/maksstyfd/stone-jungle-files/main/files/",
  "items": [
   {
+   "id": "map_brooklyn",
+   "name": "City Map - Brooklyn",
+   "group": "Карта города",
+   "v": 1,
+   "size": 39021242,
+   "parts": [
+    {
+     "f": "map_brooklyn_v1.zip",
+     "size": 39021242,
+     "sha": "cdcfca7e2a90b5280f1f3d621cead31583149184bf72a27ffd935dcd0131158f"
+    }
+   ]
+  },
+  {
+   "id": "map_queens",
+   "name": "City Map - Queens",
+   "group": "Карта города",
+   "v": 1,
+   "size": 60929269,
+   "parts": [
+    {
+     "f": "map_queens_v1.zip.00",
+     "size": 47185920,
+     "sha": "d8e28d93ebe8ee9259e9a8d3d089afca840dc6b93a47bd4d8ed88d3e1eb1215f"
+    },
+    {
+     "f": "map_queens_v1.zip.01",
+     "size": 13743349,
+     "sha": "fb1830085cd52f851a7b6d6158d578b85ba7aa075b19348206ccb32d41912a74"
+    }
+   ]
+  },
+  {
+   "id": "map_staten_island",
+   "name": "City Map - Staten Island",
+   "group": "Карта города",
+   "v": 1,
+   "size": 21308995,
+   "parts": [
+    {
+     "f": "map_staten_island_v1.zip",
+     "size": 21308995,
+     "sha": "0163cc709c4e8128175e45b101de4c64e38cedb82aacf92f1277b9f2f43ac2fd"
+    }
+   ]
+  },
+  {
+   "id": "map_long_island",
+   "name": "City Map - Long Island",
+   "group": "Карта города",
+   "v": 1,
+   "size": 149584280,
+   "parts": [
+    {
+     "f": "map_long_island_v1.zip.00",
+     "size": 47185920,
+     "sha": "1eb28b9c08e842e3cebbda4c92f64f730402adf7eb6d362cfa96f4e0a5d3f725"
+    },
+    {
+     "f": "map_long_island_v1.zip.01",
+     "size": 47185920,
+     "sha": "57172db13b3863e1e05875681635768a3049bfe8972f60911c2bee69ebe12a21"
+    },
+    {
+     "f": "map_long_island_v1.zip.02",
+     "size": 47185920,
+     "sha": "b13c5bd5efd15f16dfa63d83c64effb179bb0657a0804cca9a9b31f52dc1b189"
+    },
+    {
+     "f": "map_long_island_v1.zip.03",
+     "size": 8026520,
+     "sha": "18e9555e21644d60731f1e2c6770e99811fa67abd027e64daa733ee24d7d90c9"
+    }
+   ]
+  },
+  {
    "id": "details",
    "name": "Walls & Courtyards - all districts",
    "group": "Главное для всего города",
