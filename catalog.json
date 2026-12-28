@@ -259,6 +259,20 @@
    ]
   },
   {
+   "id": "places_7",
+   "name": "7. Central Park - Places",
+   "group": "Известные места",
+   "v": 1,
+   "size": 2348621,
+   "parts": [
+    {
+     "f": "places_7_v1.zip",
+     "size": 2348621,
+     "sha": "1039b277d0bb15d22602f6855183df48ed751dae2bb048364bdf826c163065db"
+    }
+   ]
+  },
+  {
    "id": "manhattan_upper",
    "name": "Upper Manhattan",
    "group": "Манхэттен",
