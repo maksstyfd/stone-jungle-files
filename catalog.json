@@ -352,13 +352,13 @@
    "id": "places_8",
    "name": "8. River Tunnels - Places",
    "group": "Известные места",
-   "v": 1,
-   "size": 60425,
+   "v": 2,
+   "size": 96643,
    "parts": [
     {
-     "f": "places_8_v1.zip",
-     "size": 60425,
-     "sha": "2235c8a2ee73c5ef6993c3b0419cee9c9aee1d9b302410c1f2c0cb6ff9862319"
+     "f": "places_8_v2.zip",
+     "size": 96643,
+     "sha": "28d26d73ecf160498f1a5e2541740136edd2dd3d5d43b0e9ee7d7f72ec8be77f"
     }
    ]
   },
