@@ -1,0 +1,672 @@
+{
+ "base": "https://raw.githubusercontent.com/maksstyfd/stone-jungle-files/main/files/",
+ "items": [
+  {
+   "id": "details",
+   "name": "Walls & Courtyards - all districts",
+   "group": "Главное для всего города",
+   "v": 4,
+   "size": 15302256,
+   "parts": [
+    {
+     "f": "details_v4.zip",
+     "size": 15302256,
+     "sha": "505ab778d338663a3b9af61671c8725be034bc7761f2c6b2a4a22dc7805264b8"
+    }
+   ]
+  },
+  {
+   "id": "graphics",
+   "name": "HD Graphics",
+   "group": "Главное для всего города",
+   "v": 4,
+   "size": 15905484,
+   "parts": [
+    {
+     "f": "graphics_v4.zip",
+     "size": 15905484,
+     "sha": "fd1e03e62828f11cb2460323085f73668fe87cec07267be070bbbbd527de796d"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "name": "HD People",
+   "group": "Главное для всего города",
+   "v": 1,
+   "size": 52207345,
+   "parts": [
+    {
+     "f": "people_v1.zip.00",
+     "size": 47185920,
+     "sha": "1217dbdb326f20e27cdf200cc56bcbd718e8209f79d78e0b06dfdc5bdc885a20"
+    },
+    {
+     "f": "people_v1.zip.01",
+     "size": 5021425,
+     "sha": "250584ba6cc6d7f5da889c48d2487aebdb75d4e324716297f0c470413ccc1baa"
+    }
+   ]
+  },
+  {
+   "id": "cars",
+   "name": "HD Cars",
+   "group": "Главное для всего города",
+   "v": 4,
+   "size": 38176312,
+   "parts": [
+    {
+     "f": "cars_v4.zip",
+     "size": 38176312,
+     "sha": "5acaa986638fae8e3afa6b08dd3b237c7e4de54e1d48522b94492545aee1910f"
+    }
+   ]
+  },
+  {
+   "id": "roads",
+   "name": "HD Roads",
+   "group": "Главное для всего города",
+   "v": 1,
+   "size": 2826127,
+   "parts": [
+    {
+     "f": "roads_v1.zip",
+     "size": 2826127,
+     "sha": "5a283660b4dcc8e766de87300e6f63a5cc929d9f81edc9e56a37b2d9a2042f5d"
+    }
+   ]
+  },
+  {
+   "id": "parks",
+   "name": "HD Parks",
+   "group": "Главное для всего города",
+   "v": 1,
+   "size": 3126139,
+   "parts": [
+    {
+     "f": "parks_v1.zip",
+     "size": 3126139,
+     "sha": "0fd513b4b96cac2a0edc7da7a4f5d73c7067a0abd1543887f7016c2140c97ddc"
+    }
+   ]
+  },
+  {
+   "id": "roofs",
+   "name": "HD Roofs - all districts",
+   "group": "Главное для всего города",
+   "v": 1,
+   "size": 9142210,
+   "parts": [
+    {
+     "f": "roofs_v1.zip",
+     "size": 9142210,
+     "sha": "c133669732390351b36e6d0a31dde7d9e91cedde28b7b0e9a0ee5234afa78104"
+    }
+   ]
+  },
+  {
+   "id": "shops",
+   "name": "HD Shops - all districts",
+   "group": "Главное для всего города",
+   "v": 2,
+   "size": 14842080,
+   "parts": [
+    {
+     "f": "shops_v2.zip",
+     "size": 14842080,
+     "sha": "f51e6fef47edd8f00b494fb96b1eee95f4df2bde06f809bbf9d2c363b9c956ac"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "name": "HD Business",
+   "group": "Главное для всего города",
+   "v": 1,
+   "size": 19852851,
+   "parts": [
+    {
+     "f": "business_v1.zip",
+     "size": 19852851,
+     "sha": "2a159bf15f28308f62f6b027afdee624bfeb5277905ffb91669632f38b04115e"
+    }
+   ]
+  },
+  {
+   "id": "bridges",
+   "name": "HD Bridges",
+   "group": "Главное для всего города",
+   "v": 1,
+   "size": 1923657,
+   "parts": [
+    {
+     "f": "bridges_v1.zip",
+     "size": 1923657,
+     "sha": "01e4970db458941f3cc9e4183728ef575d7ad21bd1c65dc6242ce9b5fe9b14c1"
+    }
+   ]
+  },
+  {
+   "id": "marks",
+   "name": "HD Landmarks",
+   "group": "Главное для всего города",
+   "v": 1,
+   "size": 19945206,
+   "parts": [
+    {
+     "f": "marks_v1.zip",
+     "size": 19945206,
+     "sha": "3287921fdf4a082998495f2d9cf249e2e3e17b1699a1487e546436a29b663667"
+    }
+   ]
+  },
+  {
+   "id": "gangs",
+   "name": "Gang Bases",
+   "group": "Главное для всего города",
+   "v": 1,
+   "size": 3825464,
+   "parts": [
+    {
+     "f": "gangs_v1.zip",
+     "size": 3825464,
+     "sha": "72f30f003414a770a77156b37db725830f4e1afb6b2afddb41e246ee128d7527"
+    }
+   ]
+  },
+  {
+   "id": "places_1",
+   "name": "1. Midtown Manhattan - Places",
+   "group": "Известные места",
+   "v": 1,
+   "size": 2977083,
+   "parts": [
+    {
+     "f": "places_1_v1.zip",
+     "size": 2977083,
+     "sha": "f8821b992524cc49086fc52df2a4c664c6b28d24e787ddea5dea4fdd724145b6"
+    }
+   ]
+  },
+  {
+   "id": "places_2",
+   "name": "2. Lower Manhattan - Places",
+   "group": "Известные места",
+   "v": 1,
+   "size": 464529,
+   "parts": [
+    {
+     "f": "places_2_v1.zip",
+     "size": 464529,
+     "sha": "eda000d7a59896c5349ab09022ca82b59dd54293182b8632513db143dd2a7c14"
+    }
+   ]
+  },
+  {
+   "id": "places_3",
+   "name": "3. Brooklyn - Places",
+   "group": "Известные места",
+   "v": 1,
+   "size": 1500177,
+   "parts": [
+    {
+     "f": "places_3_v1.zip",
+     "size": 1500177,
+     "sha": "aa5ba2885a985d19b7b3420a27e9e489091a7a787fcaccd5d11460145ca2290d"
+    }
+   ]
+  },
+  {
+   "id": "places_4",
+   "name": "4. Queens - Places",
+   "group": "Известные места",
+   "v": 1,
+   "size": 4042610,
+   "parts": [
+    {
+     "f": "places_4_v1.zip",
+     "size": 4042610,
+     "sha": "1377dc845c139dbcf566478da648646fd27f61bc856c5996a969cd9a01f26cb3"
+    }
+   ]
+  },
+  {
+   "id": "places_5",
+   "name": "5. Upper Manhattan - Places",
+   "group": "Известные места",
+   "v": 1,
+   "size": 3659862,
+   "parts": [
+    {
+     "f": "places_5_v1.zip",
+     "size": 3659862,
+     "sha": "02f6970250ab1e3f67991ae0b51d8a45c4ffe17e38469e0bee30416096acfb2f"
+    }
+   ]
+  },
+  {
+   "id": "places_6",
+   "name": "6. Long Island - Places",
+   "group": "Известные места",
+   "v": 1,
+   "size": 84409,
+   "parts": [
+    {
+     "f": "places_6_v1.zip",
+     "size": 84409,
+     "sha": "6eb0e3d4710a917d06ddc9d0d9274c2a1ee279e9b4a25de448eec237b2c288ae"
+    }
+   ]
+  },
+  {
+   "id": "manhattan_upper",
+   "name": "Upper Manhattan",
+   "group": "Манхэттен",
+   "v": 2,
+   "size": 119548652,
+   "parts": [
+    {
+     "f": "manhattan_upper_v2.zip.00",
+     "size": 47185920,
+     "sha": "65be326ac83cfad44a1f5ab8c6bb8198f35ac08069f11ef6bc0702c7aaf71f09"
+    },
+    {
+     "f": "manhattan_upper_v2.zip.01",
+     "size": 47185920,
+     "sha": "791f8c1baf8abf9dfaf1b41b0868f112dd787244df0b8f1ce715a2ac3d54acf3"
+    },
+    {
+     "f": "manhattan_upper_v2.zip.02",
+     "size": 25176812,
+     "sha": "03659c54b362862a90ac6cf42d5e303759f44916b8c296dbe0d29664cf7baf5c"
+    }
+   ]
+  },
+  {
+   "id": "manhattan_middle",
+   "name": "Midtown Manhattan",
+   "group": "Манхэттен",
+   "v": 2,
+   "size": 106823378,
+   "parts": [
+    {
+     "f": "manhattan_middle_v2.zip.00",
+     "size": 47185920,
+     "sha": "b1215ae7de09aaae619eafafac4975fc799456665d85320be030d939d0b6d6bf"
+    },
+    {
+     "f": "manhattan_middle_v2.zip.01",
+     "size": 47185920,
+     "sha": "50221f904ab3404d12062a225dcd2f6cac8434651dac465a0cf933b750f24a22"
+    },
+    {
+     "f": "manhattan_middle_v2.zip.02",
+     "size": 12451538,
+     "sha": "a3ee7bd9b02dd533d78dd97333778dcbac0820005e199f16106dde47d186ee53"
+    }
+   ]
+  },
+  {
+   "id": "manhattan_lower",
+   "name": "Lower Manhattan",
+   "group": "Манхэттен",
+   "v": 2,
+   "size": 115562073,
+   "parts": [
+    {
+     "f": "manhattan_lower_v2.zip.00",
+     "size": 47185920,
+     "sha": "bb047e22368a8b69496127d31c07ec404dc81718f0fe8ed5a096c9ee5ec11689"
+    },
+    {
+     "f": "manhattan_lower_v2.zip.01",
+     "size": 47185920,
+     "sha": "cda38365f79e589be8232ecfad4c93aa49370254c795412f31b185d79e0c46e3"
+    },
+    {
+     "f": "manhattan_lower_v2.zip.02",
+     "size": 21190233,
+     "sha": "afb95cc8d3c3fc887bb7fb0a4a7426ca53cd5b54dc6284c15b3bd6dab0c938b2"
+    }
+   ]
+  },
+  {
+   "id": "brooklyn_north",
+   "name": "North Brooklyn",
+   "group": "Бруклин",
+   "v": 2,
+   "size": 136554189,
+   "parts": [
+    {
+     "f": "brooklyn_north_v2.zip.00",
+     "size": 47185920,
+     "sha": "9cae3159fdf8cc69ad4b86e3318d5e304307c2a17e6a15acd7f5348fd1397e94"
+    },
+    {
+     "f": "brooklyn_north_v2.zip.01",
+     "size": 47185920,
+     "sha": "74c69d300dc04cc87334700377fca4195f226c9e7f53da5630aabae8fd2c33d1"
+    },
+    {
+     "f": "brooklyn_north_v2.zip.02",
+     "size": 42182349,
+     "sha": "3daf304edda589c98778853c2fe0567232c71cd6e94a43bb509c3452f5fff284"
+    }
+   ]
+  },
+  {
+   "id": "brooklyn_central",
+   "name": "Central Brooklyn",
+   "group": "Бруклин",
+   "v": 2,
+   "size": 142260081,
+   "parts": [
+    {
+     "f": "brooklyn_central_v2.zip.00",
+     "size": 47185920,
+     "sha": "c2928733ef1df5fee3f5f232202791d8bbc4c55f170095aac220fbed63c7ee63"
+    },
+    {
+     "f": "brooklyn_central_v2.zip.01",
+     "size": 47185920,
+     "sha": "0be3642de5405f29cd0d6cde66a3b00b095771fe24742e546a59a6f0a87d9271"
+    },
+    {
+     "f": "brooklyn_central_v2.zip.02",
+     "size": 47185920,
+     "sha": "f6ac5c1f9e41a70c4a4e07039eb3b9bfba895b7a71baa79900738aec410dc36d"
+    },
+    {
+     "f": "brooklyn_central_v2.zip.03",
+     "size": 702321,
+     "sha": "a3910595932d41732c182bab56dfba9f9a6d98fa21c3a1e6af47c1a238dc0d08"
+    }
+   ]
+  },
+  {
+   "id": "brooklyn_south",
+   "name": "South Brooklyn",
+   "group": "Бруклин",
+   "v": 2,
+   "size": 143643807,
+   "parts": [
+    {
+     "f": "brooklyn_south_v2.zip.00",
+     "size": 47185920,
+     "sha": "586671341cd424b23a175391a88077ecc4f28a0d2c943ed322a8bb78e55bdb71"
+    },
+    {
+     "f": "brooklyn_south_v2.zip.01",
+     "size": 47185920,
+     "sha": "912b47806a0a9382ac9c0a0ce02415235c29658c88613052c0313fc203e8ace9"
+    },
+    {
+     "f": "brooklyn_south_v2.zip.02",
+     "size": 47185920,
+     "sha": "a839bd2241da7330c893425c712f88b9ee9ea2dd8d923eccd99f6b96256fbfc5"
+    },
+    {
+     "f": "brooklyn_south_v2.zip.03",
+     "size": 2086047,
+     "sha": "c001a6e69da20c2b1a3c3e519f3f74d7570d74ffb135ea79a0842a0c03ea3487"
+    }
+   ]
+  },
+  {
+   "id": "queens_west",
+   "name": "West Queens",
+   "group": "Квинс",
+   "v": 2,
+   "size": 177179716,
+   "parts": [
+    {
+     "f": "queens_west_v2.zip.00",
+     "size": 47185920,
+     "sha": "9b86550cdba4077aa6b8327ef98d0feda68fd58f27a3b3f6c507fca358ce38e8"
+    },
+    {
+     "f": "queens_west_v2.zip.01",
+     "size": 47185920,
+     "sha": "6101a4fbda3760e500a4070cfac4740e5f8f570038d2e6f651a116b7db52c3d3"
+    },
+    {
+     "f": "queens_west_v2.zip.02",
+     "size": 47185920,
+     "sha": "124c3dd518d7e5881ce8be372bfc4e4314e6fe87c08769fe3cffb7d125fb7ced"
+    },
+    {
+     "f": "queens_west_v2.zip.03",
+     "size": 35621956,
+     "sha": "e9be4b60f302b0f7e0d3680f477ae5d3be26bcaab960e45425f3997f76c3bb0d"
+    }
+   ]
+  },
+  {
+   "id": "queens_east",
+   "name": "East Queens",
+   "group": "Квинс",
+   "v": 2,
+   "size": 174795237,
+   "parts": [
+    {
+     "f": "queens_east_v2.zip.00",
+     "size": 47185920,
+     "sha": "926f3a190e219ec7e6a60dbb0f99766a5da64ac87616bb1109bddac6ff5ad843"
+    },
+    {
+     "f": "queens_east_v2.zip.01",
+     "size": 47185920,
+     "sha": "dedfb185f3dba770a6be5eb0365d073fe74f27f0d3714c1fde7f8b8fcc9c46de"
+    },
+    {
+     "f": "queens_east_v2.zip.02",
+     "size": 47185920,
+     "sha": "75dd0e22a5f72b713dc21840738b6fe4956569ae263f2b3ada03af9237468be5"
+    },
+    {
+     "f": "queens_east_v2.zip.03",
+     "size": 33237477,
+     "sha": "9d5df7bf530a4f60b9ca9215641eba2965a5440a14cd05de37aaab516ad825bc"
+    }
+   ]
+  },
+  {
+   "id": "queens_south",
+   "name": "South Queens",
+   "group": "Квинс",
+   "v": 2,
+   "size": 174663016,
+   "parts": [
+    {
+     "f": "queens_south_v2.zip.00",
+     "size": 47185920,
+     "sha": "e7bdf1e750915da42ce4ec7a3452f683e493c8779b374db71509b5d1e6916134"
+    },
+    {
+     "f": "queens_south_v2.zip.01",
+     "size": 47185920,
+     "sha": "2d790963c32daa498f571cc53760d66bf555f418429e3b8460b8c04b42b89117"
+    },
+    {
+     "f": "queens_south_v2.zip.02",
+     "size": 47185920,
+     "sha": "2ea806a10bbcbc86d919108b0941465c19cbd2a8b0e762df60f8ce286a7ef31b"
+    },
+    {
+     "f": "queens_south_v2.zip.03",
+     "size": 33105256,
+     "sha": "58528e756a07fe263ce926826d15f342cba66827029c5120f331cec84d3721bc"
+    }
+   ]
+  },
+  {
+   "id": "long_island_north",
+   "name": "North Shore",
+   "group": "Лонг-Айленд",
+   "v": 1,
+   "size": 201154404,
+   "parts": [
+    {
+     "f": "long_island_north_v1.zip.00",
+     "size": 47185920,
+     "sha": "bd9b5d83b1a91b5f5b06bc2bb47bf3b6a2a6bf1577e4e64aa388bfed6a4c0633"
+    },
+    {
+     "f": "long_island_north_v1.zip.01",
+     "size": 47185920,
+     "sha": "63590e1490048d1bd3f4fdda00bf8a0812938b8b2f880ac425a546f68292a7f8"
+    },
+    {
+     "f": "long_island_north_v1.zip.02",
+     "size": 47185920,
+     "sha": "1fa302c552791b9d060926e7835fd26344340ecb6ca7889dfc095b9388c76581"
+    },
+    {
+     "f": "long_island_north_v1.zip.03",
+     "size": 47185920,
+     "sha": "ef088dfd4792d6afa67cc2236adee29e425ab260fbfe4d4257d247b4f103345a"
+    },
+    {
+     "f": "long_island_north_v1.zip.04",
+     "size": 12410724,
+     "sha": "818bd5abd3565094f4e946276edda9e96ed0f341de839af4d448128ddab372cd"
+    }
+   ]
+  },
+  {
+   "id": "long_island_central",
+   "name": "Central Nassau",
+   "group": "Лонг-Айленд",
+   "v": 1,
+   "size": 187412865,
+   "parts": [
+    {
+     "f": "long_island_central_v1.zip.00",
+     "size": 47185920,
+     "sha": "14c4ef3708cbf71526251ed993a4b88bd88db458a4abb74c170cca9275ee1616"
+    },
+    {
+     "f": "long_island_central_v1.zip.01",
+     "size": 47185920,
+     "sha": "c9b4bfc01bfc2989cd74aa26a12a91a168a4c3cfdf889089eea266c9fd29e791"
+    },
+    {
+     "f": "long_island_central_v1.zip.02",
+     "size": 47185920,
+     "sha": "1abafbc5768c558fe37036e522f0ce9adc03d180cea67c384e3b00a3eb3d6905"
+    },
+    {
+     "f": "long_island_central_v1.zip.03",
+     "size": 45855105,
+     "sha": "68d7df32bd996e4bd1bcc6d0791e7e3f9db92297d8625be6e843fc24855e8ae5"
+    }
+   ]
+  },
+  {
+   "id": "long_island_south",
+   "name": "South Shore",
+   "group": "Лонг-Айленд",
+   "v": 1,
+   "size": 193945815,
+   "parts": [
+    {
+     "f": "long_island_south_v1.zip.00",
+     "size": 47185920,
+     "sha": "250045fbf67a531c48db9e4ad1dd4609d05a7a9f0b41a245f953f8ba7c2622b5"
+    },
+    {
+     "f": "long_island_south_v1.zip.01",
+     "size": 47185920,
+     "sha": "3573895a5ccdb1db8166b30602175ea9eaaabc08f413a3b7bc1bb589164bf4af"
+    },
+    {
+     "f": "long_island_south_v1.zip.02",
+     "size": 47185920,
+     "sha": "6ed8a89ef1718d0ff749e0b06ef2d50e93edd9342fa3ee11c02ba602229d85ed"
+    },
+    {
+     "f": "long_island_south_v1.zip.03",
+     "size": 47185920,
+     "sha": "f020d250fe6ff97de2f4f5956774628cb6be0ab19885c62750eaaeba11e811e9"
+    },
+    {
+     "f": "long_island_south_v1.zip.04",
+     "size": 5202135,
+     "sha": "18f08df453a1d8db50e540551f65fd2376cc672d20230d788c41525dd20a2f79"
+    }
+   ]
+  },
+  {
+   "id": "staten_island_north",
+   "name": "Staten Island North",
+   "group": "Статен-Айленд",
+   "v": 1,
+   "size": 127561623,
+   "parts": [
+    {
+     "f": "staten_island_north_v1.zip.00",
+     "size": 47185920,
+     "sha": "3175c16f17638b99140596279edd4b20d805950cb70c41cd6c59cb4b3ef424d3"
+    },
+    {
+     "f": "staten_island_north_v1.zip.01",
+     "size": 47185920,
+     "sha": "6eeeda70310ccdd2a2af11b7790c03b19a54bec3101b966d1a42072e73c321c9"
+    },
+    {
+     "f": "staten_island_north_v1.zip.02",
+     "size": 33189783,
+     "sha": "618382ef2fc45ad4bb6d84b19527a83dc422b5611c2cd50248c69fe3dee0e959"
+    }
+   ]
+  },
+  {
+   "id": "staten_island_central",
+   "name": "Staten Island Central",
+   "group": "Статен-Айленд",
+   "v": 1,
+   "size": 130439732,
+   "parts": [
+    {
+     "f": "staten_island_central_v1.zip.00",
+     "size": 47185920,
+     "sha": "9346167482f8dd3124d35094250acf2ee5469d3bb18e90ffa1787475adcf3623"
+    },
+    {
+     "f": "staten_island_central_v1.zip.01",
+     "size": 47185920,
+     "sha": "101e15b828a75237dbe98d6b57c35c55a8b15ba626d02cf7de7f59bcf05027cf"
+    },
+    {
+     "f": "staten_island_central_v1.zip.02",
+     "size": 36067892,
+     "sha": "1e1945e36ff88c1c8d0dc988a95da18bdf202ba9b0842f8f0c1b2f869c37a7a2"
+    }
+   ]
+  },
+  {
+   "id": "staten_island_south",
+   "name": "Staten Island South",
+   "group": "Статен-Айленд",
+   "v": 1,
+   "size": 131212839,
+   "parts": [
+    {
+     "f": "staten_island_south_v1.zip.00",
+     "size": 47185920,
+     "sha": "17d4d55921a4ace1355fb33de3a55d7bd211a48207698f3e2982fb49861f2bed"
+    },
+    {
+     "f": "staten_island_south_v1.zip.01",
+     "size": 47185920,
+     "sha": "1ff2606259a30d38d922dad2d2ba08cc3162b76c41543e7e1a737cc0c711191c"
+    },
+    {
+     "f": "staten_island_south_v1.zip.02",
+     "size": 36840999,
+     "sha": "4abd86b52c1544a908069abb186b5cab7dfa26b31f447d351427322a90f6550a"
+    }
+   ]
+  }
+ ]
+}
