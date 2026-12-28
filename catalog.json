@@ -273,6 +273,20 @@
    ]
   },
   {
+   "id": "places_8",
+   "name": "8. River Tunnels - Places",
+   "group": "Известные места",
+   "v": 1,
+   "size": 60425,
+   "parts": [
+    {
+     "f": "places_8_v1.zip",
+     "size": 60425,
+     "sha": "2235c8a2ee73c5ef6993c3b0419cee9c9aee1d9b302410c1f2c0cb6ff9862319"
+    }
+   ]
+  },
+  {
    "id": "manhattan_upper",
    "name": "Upper Manhattan",
    "group": "Манхэттен",
