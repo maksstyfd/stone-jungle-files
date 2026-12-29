@@ -350,15 +350,15 @@
   },
   {
    "id": "places_8",
-   "name": "8. River Tunnels - Places",
+   "name": "8. Rivers & Piers - Places",
    "group": "Известные места",
-   "v": 2,
-   "size": 96643,
+   "v": 3,
+   "size": 755959,
    "parts": [
     {
-     "f": "places_8_v2.zip",
-     "size": 96643,
-     "sha": "28d26d73ecf160498f1a5e2541740136edd2dd3d5d43b0e9ee7d7f72ec8be77f"
+     "f": "places_8_v3.zip",
+     "size": 755959,
+     "sha": "5e01f1ab6420bb36bd9d21e6c174d5c9add788f27ff9778b15061f4f16865a7f"
     }
    ]
   },
