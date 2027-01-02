@@ -128,18 +128,23 @@
    "id": "cars",
    "name": "HD Cars",
    "group": "Главное для всего города",
-   "v": 5,
-   "size": 66514561,
+   "v": 6,
+   "size": 110692529,
    "parts": [
     {
-     "f": "cars_v5.zip.00",
+     "f": "cars_v6.zip.00",
      "size": 47185920,
-     "sha": "e8787fd49b12726251f2322e47a07162801d1b64c627f539ed7d636af581ee56"
+     "sha": "c86e92561b633c5248304dcf6a9d141be95879154910956d2257f50b6dba48e9"
     },
     {
-     "f": "cars_v5.zip.01",
-     "size": 19328641,
-     "sha": "f7cf91cac270ee49303d1094cc6343085b661625549af1ff5dc3ff0f30a85134"
+     "f": "cars_v6.zip.01",
+     "size": 47185920,
+     "sha": "ae4b73aa4b3ed0c9d60c46bbba9f8954e054060187d308bcc78cf27d53e4b67d"
+    },
+    {
+     "f": "cars_v6.zip.02",
+     "size": 16320689,
+     "sha": "8ae14f27694fd708f544dc4f8c3a96c2e8e52b4d422807355206ab66a4395b28"
     }
    ]
   },
