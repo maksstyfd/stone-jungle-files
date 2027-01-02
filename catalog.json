@@ -224,6 +224,25 @@
    ]
   },
   {
+   "id": "rooms",
+   "name": "Main Houses",
+   "group": "Главное для всего города",
+   "v": 1,
+   "size": 67123276,
+   "parts": [
+    {
+     "f": "rooms_v1.zip.00",
+     "size": 47185920,
+     "sha": "71a6d0970dd0b569aefad8a58b70bec1b085051abc245c084bfa7219794dc9d5"
+    },
+    {
+     "f": "rooms_v1.zip.01",
+     "size": 19937356,
+     "sha": "aed7c2f589d2a5f7eb4a00765a06f328973dc98f15fe8c602514361273da3f4a"
+    }
+   ]
+  },
+  {
    "id": "bridges",
    "name": "HD Bridges",
    "group": "Главное для всего города",
