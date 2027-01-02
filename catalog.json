@@ -81,13 +81,13 @@
    "id": "details",
    "name": "Walls & Courtyards - all districts",
    "group": "Главное для всего города",
-   "v": 5,
-   "size": 15640861,
+   "v": 6,
+   "size": 16024820,
    "parts": [
     {
-     "f": "details_v5.zip",
-     "size": 15640861,
-     "sha": "c877fdca783143a7fd07848a7bb7d7f104a80e204cb3e93744f5666ff5a67ca1"
+     "f": "details_v6.zip",
+     "size": 16024820,
+     "sha": "41bec60a4271f35c135e8d0c050f842b20020fa8e3f7998e2a1a4ca8b6a2a5e2"
     }
    ]
   },
@@ -95,13 +95,13 @@
    "id": "graphics",
    "name": "HD Graphics",
    "group": "Главное для всего города",
-   "v": 4,
-   "size": 15905484,
+   "v": 5,
+   "size": 16903155,
    "parts": [
     {
-     "f": "graphics_v4.zip",
-     "size": 15905484,
-     "sha": "fd1e03e62828f11cb2460323085f73668fe87cec07267be070bbbbd527de796d"
+     "f": "graphics_v5.zip",
+     "size": 16903155,
+     "sha": "7be69739146bb56c34769b6119a358e313f4d39acdda1a317a4aaf93836aa3c9"
     }
    ]
   },
@@ -109,18 +109,18 @@
    "id": "people",
    "name": "HD People",
    "group": "Главное для всего города",
-   "v": 1,
-   "size": 52207345,
+   "v": 2,
+   "size": 58392586,
    "parts": [
     {
-     "f": "people_v1.zip.00",
+     "f": "people_v2.zip.00",
      "size": 47185920,
-     "sha": "1217dbdb326f20e27cdf200cc56bcbd718e8209f79d78e0b06dfdc5bdc885a20"
+     "sha": "2ee433d1201198d599bad4953084927be9324ab75e84490ea5764e5bb2089aec"
     },
     {
-     "f": "people_v1.zip.01",
-     "size": 5021425,
-     "sha": "250584ba6cc6d7f5da889c48d2487aebdb75d4e324716297f0c470413ccc1baa"
+     "f": "people_v2.zip.01",
+     "size": 11206666,
+     "sha": "5fa75e758e728a87285372a3ecc36f9f358d5e3bf03aa84e280168012a1246de"
     }
    ]
   },
@@ -128,13 +128,18 @@
    "id": "cars",
    "name": "HD Cars",
    "group": "Главное для всего города",
-   "v": 4,
-   "size": 38176312,
+   "v": 5,
+   "size": 66514561,
    "parts": [
     {
-     "f": "cars_v4.zip",
-     "size": 38176312,
-     "sha": "5acaa986638fae8e3afa6b08dd3b237c7e4de54e1d48522b94492545aee1910f"
+     "f": "cars_v5.zip.00",
+     "size": 47185920,
+     "sha": "e8787fd49b12726251f2322e47a07162801d1b64c627f539ed7d636af581ee56"
+    },
+    {
+     "f": "cars_v5.zip.01",
+     "size": 19328641,
+     "sha": "f7cf91cac270ee49303d1094cc6343085b661625549af1ff5dc3ff0f30a85134"
     }
    ]
   },
@@ -226,13 +231,13 @@
    "id": "marks",
    "name": "HD Landmarks",
    "group": "Главное для всего города",
-   "v": 1,
-   "size": 19945206,
+   "v": 2,
+   "size": 19939614,
    "parts": [
     {
-     "f": "marks_v1.zip",
-     "size": 19945206,
-     "sha": "3287921fdf4a082998495f2d9cf249e2e3e17b1699a1487e546436a29b663667"
+     "f": "marks_v2.zip",
+     "size": 19939614,
+     "sha": "dbda4ac95fe40e02adbf00f1d3321a3b379933997eb209e432c0525a7c4a3630"
     }
    ]
   },
@@ -254,13 +259,13 @@
    "id": "places_1",
    "name": "1. Midtown Manhattan - Places",
    "group": "Известные места",
-   "v": 1,
-   "size": 2977083,
+   "v": 2,
+   "size": 2983684,
    "parts": [
     {
-     "f": "places_1_v1.zip",
-     "size": 2977083,
-     "sha": "f8821b992524cc49086fc52df2a4c664c6b28d24e787ddea5dea4fdd724145b6"
+     "f": "places_1_v2.zip",
+     "size": 2983684,
+     "sha": "11286db6d54893b3eca5ab5bf045194204914ed6cbffdf3c2420fc6007f13e59"
     }
    ]
   },
@@ -338,13 +343,13 @@
    "id": "places_7",
    "name": "7. Central Park - Places",
    "group": "Известные места",
-   "v": 1,
-   "size": 2348621,
+   "v": 2,
+   "size": 2355995,
    "parts": [
     {
-     "f": "places_7_v1.zip",
-     "size": 2348621,
-     "sha": "1039b277d0bb15d22602f6855183df48ed751dae2bb048364bdf826c163065db"
+     "f": "places_7_v2.zip",
+     "size": 2355995,
+     "sha": "62d441309b4838d2f0ecc6cd3ca186905150bd5562084bf2b1dd3cbe250a6ee6"
     }
    ]
   },
