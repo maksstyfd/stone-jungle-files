@@ -325,13 +325,13 @@
    "id": "places_5",
    "name": "5. Upper Manhattan - Places",
    "group": "Известные места",
-   "v": 1,
-   "size": 3659862,
+   "v": 2,
+   "size": 3654952,
    "parts": [
     {
-     "f": "places_5_v1.zip",
-     "size": 3659862,
-     "sha": "02f6970250ab1e3f67991ae0b51d8a45c4ffe17e38469e0bee30416096acfb2f"
+     "f": "places_5_v2.zip",
+     "size": 3654952,
+     "sha": "1d2c059a461e0a393cf08cd678f46cec4ea35bbb9885af662356151143c40aec"
     }
    ]
   },
@@ -367,13 +367,13 @@
    "id": "places_8",
    "name": "8. Rivers & Piers - Places",
    "group": "Известные места",
-   "v": 3,
-   "size": 755959,
+   "v": 4,
+   "size": 762672,
    "parts": [
     {
-     "f": "places_8_v3.zip",
-     "size": 755959,
-     "sha": "5e01f1ab6420bb36bd9d21e6c174d5c9add788f27ff9778b15061f4f16865a7f"
+     "f": "places_8_v4.zip",
+     "size": 762672,
+     "sha": "7038c097969b9134529a1113f31085e004d5b79d5bf3fa16d293dc551ced773d"
     }
    ]
   },
