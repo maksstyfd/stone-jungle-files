@@ -109,18 +109,23 @@
    "id": "people",
    "name": "HD People",
    "group": "Главное для всего города",
-   "v": 2,
-   "size": 58392586,
+   "v": 3,
+   "size": 111518226,
    "parts": [
     {
-     "f": "people_v2.zip.00",
+     "f": "people_v3.zip.00",
      "size": 47185920,
-     "sha": "2ee433d1201198d599bad4953084927be9324ab75e84490ea5764e5bb2089aec"
+     "sha": "4f8ce608ed78a302e22c4bde95c878a49e439a2f0c82e8e90968b8c23a4e538c"
     },
     {
-     "f": "people_v2.zip.01",
-     "size": 11206666,
-     "sha": "5fa75e758e728a87285372a3ecc36f9f358d5e3bf03aa84e280168012a1246de"
+     "f": "people_v3.zip.01",
+     "size": 47185920,
+     "sha": "30e1237ae448b0e4ed47150b5ad48bf0e2d6bb53c31366dc4fabdee06a660204"
+    },
+    {
+     "f": "people_v3.zip.02",
+     "size": 17146386,
+     "sha": "838470f35072eb5d9743822f9cbeaf969e54cea9fb157a9aede8b3addc4aba18"
     }
    ]
   },
