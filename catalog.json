@@ -81,13 +81,13 @@
    "id": "details",
    "name": "Walls & Courtyards - all districts",
    "group": "Главное для всего города",
-   "v": 6,
-   "size": 16024820,
+   "v": 7,
+   "size": 16447412,
    "parts": [
     {
-     "f": "details_v6.zip",
-     "size": 16024820,
-     "sha": "41bec60a4271f35c135e8d0c050f842b20020fa8e3f7998e2a1a4ca8b6a2a5e2"
+     "f": "details_v7.zip",
+     "size": 16447412,
+     "sha": "f4a6f1d320b46eba9e51ed9ef168c26597d6b5219ce438d3964e2defaa09694a"
     }
    ]
   },
