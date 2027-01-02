@@ -241,13 +241,13 @@
    "id": "marks",
    "name": "HD Landmarks",
    "group": "Главное для всего города",
-   "v": 2,
-   "size": 19939614,
+   "v": 3,
+   "size": 19947246,
    "parts": [
     {
-     "f": "marks_v2.zip",
-     "size": 19939614,
-     "sha": "dbda4ac95fe40e02adbf00f1d3321a3b379933997eb209e432c0525a7c4a3630"
+     "f": "marks_v3.zip",
+     "size": 19947246,
+     "sha": "0d94416c2fa8d667cd2b62fc7ef62c5592f1ee1582f90cf6f86013f377c3a7b2"
     }
    ]
   },
@@ -269,13 +269,13 @@
    "id": "places_1",
    "name": "1. Midtown Manhattan - Places",
    "group": "Известные места",
-   "v": 2,
-   "size": 2983684,
+   "v": 3,
+   "size": 2978684,
    "parts": [
     {
-     "f": "places_1_v2.zip",
-     "size": 2983684,
-     "sha": "11286db6d54893b3eca5ab5bf045194204914ed6cbffdf3c2420fc6007f13e59"
+     "f": "places_1_v3.zip",
+     "size": 2978684,
+     "sha": "ac656afa2b6e5d1e859ff6d344e86528854ba2212e34c5997a5e247af93797af"
     }
    ]
   },
@@ -297,13 +297,13 @@
    "id": "places_3",
    "name": "3. Brooklyn - Places",
    "group": "Известные места",
-   "v": 1,
-   "size": 1500177,
+   "v": 2,
+   "size": 1495575,
    "parts": [
     {
-     "f": "places_3_v1.zip",
-     "size": 1500177,
-     "sha": "aa5ba2885a985d19b7b3420a27e9e489091a7a787fcaccd5d11460145ca2290d"
+     "f": "places_3_v2.zip",
+     "size": 1495575,
+     "sha": "c54df08644b5ffa8973b440ff35af4f1173b2db3c667316fb4400ed1f6bb0c2e"
     }
    ]
   },
@@ -311,13 +311,13 @@
    "id": "places_4",
    "name": "4. Queens - Places",
    "group": "Известные места",
-   "v": 1,
-   "size": 4042610,
+   "v": 2,
+   "size": 4041876,
    "parts": [
     {
-     "f": "places_4_v1.zip",
-     "size": 4042610,
-     "sha": "1377dc845c139dbcf566478da648646fd27f61bc856c5996a969cd9a01f26cb3"
+     "f": "places_4_v2.zip",
+     "size": 4041876,
+     "sha": "aca1e3a6ad7a659a911e2983f1e55d352c1663164f025303bf9bb3dc6efa56e6"
     }
    ]
   },
@@ -353,13 +353,13 @@
    "id": "places_7",
    "name": "7. Central Park - Places",
    "group": "Известные места",
-   "v": 2,
-   "size": 2355995,
+   "v": 3,
+   "size": 2471298,
    "parts": [
     {
-     "f": "places_7_v2.zip",
-     "size": 2355995,
-     "sha": "62d441309b4838d2f0ecc6cd3ca186905150bd5562084bf2b1dd3cbe250a6ee6"
+     "f": "places_7_v3.zip",
+     "size": 2471298,
+     "sha": "561fa7896ab2e09c6894f8806912359cc97360202661928e834169adf3ea9cf8"
     }
    ]
   },
